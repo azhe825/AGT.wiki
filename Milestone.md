@@ -1,5 +1,5 @@
 ##Weighted F1 score results:
-![file](https://github.com/ai-se/e-disc/blob/master/Zhe/10-14/figure/Zhe_anime.png)
+![file](https://github.com/azhe825/AGT/blob/master/fig/Zhe_anime.png)
 
 ```
 You are running: train_num_change
